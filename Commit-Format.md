@@ -10,6 +10,6 @@ chore: Regular code maintenance.[ You can also use emojis to represent commit ty
 
 # Commit Format
 
-<type>: <description of commit>
+\<type\>: \<description of commit\>
 
-<extra description if necessary>
+\<extra description if necessary\>
