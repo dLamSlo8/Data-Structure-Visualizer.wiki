@@ -11,3 +11,5 @@ These are our MVP data structures and algorithms.
 - Sorting (Bubble, Selection, Insertion, Merge, Quick)
 - Binary Search
 - Hashing Collision
+
+Note: Bolded items are for initial iteration.
