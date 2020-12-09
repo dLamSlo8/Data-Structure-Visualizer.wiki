@@ -1,0 +1,13 @@
+These are our MVP data structures and algorithms.
+
+# Data Structures
+- **Binary Search Tree**
+- Ternary Search Tree (Trie)
+- **Heap**
+
+# Algorithms
+- **Tree Traversals (preorder, inorder, postorder) (Binary Tree**
+- **Graph Traversals / Shortest Path (DFS, BFS, Djikstra's)**
+- Sorting (Bubble, Selection, Insertion, Merge, Quick)
+- Binary Search
+- Hashing Collision
