@@ -7,8 +7,8 @@ Here I'll document the process of learning how to animate with react-spring and 
 - Allows us to override scripts imperatively, which is useful for auto-play and the various controls involved that can interrupt each other.
 
 ### Async animation scripts can now include any config acceptable by useSpring.
-- This allows us to have more control over scripting, especially when it comes to our auto-play animations, where we constantly need to change config to accomodate various controls.
+- Allows us to have more control over scripting, especially when it comes to our auto-play animations, where we constantly need to change config to accomodate various controls.
 
 ### Stop actually stops animations (and even delayed animations!)
-- This allows us to trust the stop function :)
+- Allows us to trust the stop function :)
 # Animation Use Cases
