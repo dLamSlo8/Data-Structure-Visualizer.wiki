@@ -1,1 +1,4 @@
-Lorem ipsum
+# Auto-play
+
+
+# Manual
