@@ -29,7 +29,7 @@
     * **D3Context**: Context for d3 representation of our data structures. Now we can update and pull its value from anywhere.
     * **AnimationContext**: Context for animation information. Our main use case for this context is to be able to update animation state such as configuration or step generator functions more easily from anywhere in the component tree, and use such information mainly in the useAnimationControl hook.
 # Contributing
-## Creating a new DSA page.
+## Creating a new DSA page
 1. Add the page component to /pages directory (look to [/pages](#pages) section above)
 2. Within page component, render only the DSAPageLayout component, where you can pass in the Actions and Visualization sections. This will generate the appropriate UI for the page.
 3. Create any custom state within the page component necessary to communicate between Actions and Visualization sections (use tree-traversal.jsx as reference)
