@@ -36,7 +36,6 @@
 
 Example:
 ```javascript
-/* In page component */
 export default function PageName() {
    /* custom state */
    return (
