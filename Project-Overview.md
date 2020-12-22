@@ -109,11 +109,13 @@ fix: A bug fix
 
 style: Feature and updates related to styling
 
-refactor: Refactoring a specific section of the codebase
+refactor: Refactoring a specific section of the codebase (usually if it's not feature or fix but a change to the codebase, it'll be this type)
 
 test: Everything related to testing
 
 docs: Everything related to documentation
 
-chore: Regular code maintenance.[ You can also use emojis to represent commit types]
+chore: Regular code maintenance
+
+config: Everything related to project configuration/package management
 
