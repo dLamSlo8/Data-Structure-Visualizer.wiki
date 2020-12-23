@@ -1,5 +1,6 @@
 # Table of Contents
 * [Project Structure](#project-structure)
+* [Project Stack](#project-stack)
 * [Contributing](#contributing)
 * [Git Commit Format](#git-commits)
 # Project Structure
@@ -31,6 +32,33 @@
     * **AnimationContext**: Context for animation information. Our main use case for this context is to be able to update animation state such as configuration or step generator functions more easily from anywhere in the component tree, and use such information mainly in the useAnimationControl hook.
 
 [Back to top](#table-of-contents)
+
+# Project Stack
+Here is the list of technologies we're using for this project as well as a brief intro/description of each.
+## NextJS
+* A React framework that facilitates creating production-ready apps more effectively than just using CRA.
+* **Key features**:
+    * Page-based routing 
+    * Static pre-rendering (i.e. we can pre-build our webpages with as much static HTML as possible, leaving dynamic JS like our React code to only be used at runtime. This improves SEO and performance.)
+    * Automatic bundling based on pages (so we only load what is necessary for the current page. If we were to do this with CRA, we would need to manually do code-splitting with dynamic imports)
+### Links
+* [NextJS Homepage](https://nextjs.org)
+* [NextJS Official Tutorial](https://nextjs.org/learn/basics/create-nextjs-app)
+## D3.js
+* A data visualization library that allows us to do standard DOM manipulation, but extended to be able to add and retrieve data to and from DOM elements, and generate layouts like trees that position nodes automatically for us.
+### Links
+* [D3.js Homepage](https://d3js.org)
+* [D3 tutorial](https://d3indepth.com)
+## TailwindCSS
+* A CSS framework based on utility classes for quicker development. Every standard CSS property is mapped to a particular utility class. 
+* TailwindCSS allows us to extend the utility classes easily to create our own specific design system.
+* With Tailwind, it's a big mental shift from working in both HTML and CSS files, to just working in HTML entirely and updating/extending classes only when necessary (i.e. to extend Tailwind functionality). Instead of extracting elements into semantic classes, we instead extract based on components with utility classes applied to them.
+### Links
+* [Tailwind Homepage](https://tailwindcss.com/) (use this especially to look up the utility classes for the CSS property you're looking for)
+* [Tailwind Playground (for testing)](https://play.tailwindcss.com/)
+
+[Back to top](#table-of-contents)
+
 # Contributing
 ## Creating a new DSA page
 1. Add the page component to /pages directory (look to [/pages](#pages) section above)
