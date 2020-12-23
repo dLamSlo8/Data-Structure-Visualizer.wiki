@@ -28,7 +28,8 @@ This will be a modal that can be moved around the screen. Will consist of inform
 
 # Requirements
 * Every animation is a react-spring script that consists of steps.
-* Every step consists of the element that is being animated and what its "animation variable" is animating to.
+* Every step consists of list of elements that are being animated and what its "animation variable" is animating to.
     * So basically every element has an "animation variable" that's defined in the beginning. In the case of the tree traversal element, its animation variable is xy, a list containing x and y values.
+    * **NOTE**: This makes it such that elements will animate at the same speed at all times. Think it's okay in our case.
 # Unknowns/questions
 * For binary tree traversal, does going back up a node to get to the next step count as a step in itself?
