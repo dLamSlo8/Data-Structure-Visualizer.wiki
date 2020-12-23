@@ -29,6 +29,8 @@
 * Examples:
     * **D3Context**: Context for d3 representation of our data structures. Now we can update and pull its value from anywhere.
     * **AnimationContext**: Context for animation information. Our main use case for this context is to be able to update animation state such as configuration or step generator functions more easily from anywhere in the component tree, and use such information mainly in the useAnimationControl hook.
+
+[Back to top](#table-of-contents)
 # Contributing
 ## Creating a new DSA page
 1. Add the page component to /pages directory (look to [/pages](#pages) section above)
@@ -95,6 +97,7 @@ function Component({ prop1 }) {
 }
 ```
 
+[Back to top](#table-of-contents)
 ## Git Commits
 ### Commit Format
 
@@ -116,7 +119,8 @@ test: Everything related to testing
 
 docs: Everything related to documentation
 
-chore: Regular code maintenance
+chore: Regular code maintenance (use this for merging with remote changes)
 
 config: Everything related to project configuration/package management
 
+[Back to top](#table-of-contents)
