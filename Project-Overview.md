@@ -77,9 +77,9 @@ Component.propTypes = {
 };
 
 /**
- * Component that represents ...
+ * Description ...
  * Responsibility: Render component and ...
- * @state state1 Description
+ * @state state1 - Description
  */
 function Component({ prop1 }) {
     const [state1, setState1] = useState(null);
