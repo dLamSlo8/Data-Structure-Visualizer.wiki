@@ -1,6 +1,7 @@
 # Table of Contents
 * [Project Structure](#project-structure)
 * [Contributing](#contributing)
+* [Git Commit Format](#git-commits)
 # Project Structure
 ## /components
 * Contains all components for every page, excluding the page components themselves.
