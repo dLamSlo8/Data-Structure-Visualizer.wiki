@@ -1,4 +1,3 @@
-# Auto-play
+This will be an in-depth doc on the user flows for controlling animations.
 
-
-# Manual
+![asd](https://i.imgur.com/a/bQC1Rws.jpg)
