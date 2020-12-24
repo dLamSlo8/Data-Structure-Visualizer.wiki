@@ -1,5 +1,8 @@
 This will be an in-depth doc on the animation feature of this site to help gauge how we can tackle any generalized case.
 
+# Animation Requirements
+## Auto-play
+* When animation mode is off, only play button should be visible. Everything else is grayed out. 
 
 # Animation Log
 This will be a modal that can be moved around the screen. Will consist of information necessary for the user to understand the steps in the animation process for their specific visualization.
