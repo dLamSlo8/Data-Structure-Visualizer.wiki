@@ -147,7 +147,7 @@ test: Everything related to testing
 
 docs: Everything related to documentation
 
-chore: Regular code maintenance (use this for merging with remote changes)
+chore: Regular code maintenance
 
 config: Everything related to project configuration/package management
 
