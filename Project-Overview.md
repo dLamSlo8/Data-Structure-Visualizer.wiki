@@ -70,7 +70,7 @@ The **elements** are any component on the screen that will change during the ani
 {
    id: <a unique identifier for the animation element>,
    component: <a React component representing the element itself>,
-   componentProps: <any props necessary for the element>
+   componentProps: <any props necessary for the element (excluding the animation props, which are defined in the steps)>
 }
 ```
 ##### Animation steps
