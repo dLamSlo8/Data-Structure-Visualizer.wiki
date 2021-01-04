@@ -60,6 +60,64 @@ Here is the list of technologies we're using for this project as well as a brief
 [Back to top](#table-of-contents)
 
 # Contributing
+## Adding new animations
+### The animation feature explained
+#### Elements & Steps
+There are two important aspects of animation: the **animation elements** and the **animation steps**. 
+##### Animation elements
+The **elements** are any component on the screen that will change during the animation. In the case of tree traversal, it is the traversal element and all the text elements. The elements themselves are represented by objects in the form of:
+```javascript
+{
+   id: <a unique identifier for the animation element>,
+   component: <a React component representing the element itself>,
+   componentProps: <any props necessary for the element>
+}
+```
+##### Animation steps
+The **steps** is an array with each element representing a snapshot of the animation at that particular step. It is in the form of:
+```javascript
+[{
+   <elementID (i.e. 'id' of element object)>: {
+       state: {
+          <state-property>: <state-value for the current step>
+       },
+       config: {
+          <config-property>: <config-value for the current step>
+       },
+       log: <string representation of the current step to be added to the animation log>
+    }
+}, ...]
+```
+The **state** object will directly correspond to props passed to the component when the animation is running. For example, with the traversal ring element for tree traversal, the state is in the form of:
+```javascript
+state: {
+   'xy': [<x>, <y>]
+}
+```
+Thus, during animation, the component, TraversalAnimationElement, will also take in a prop of 'xy' with the current animated value:
+```javascript
+<TraversalAnimationElement xy={xy} />
+```
+This mapping is automatically done for us. Just make sure your animation component can receive such a prop and render it appropriately.
+
+The **config** object represents react-spring specific config for this particular animation element's step. In the case of the text elements for tree traversal, I needed to make sure that the change in appearance (i.e. black -> red) was instant rather than animated, so that specific config was
+```javascript
+config: {
+   duration: 0
+}
+```
+For more information on the types of configuration, refer to this [react-spring documentation page](https://www.react-spring.io/docs/hooks/api). However, most of the time, it will probably be used for duration: 0.
+
+#### Data flow
+*This section describes how animation data flows through the app.*
+* Whenever isAnimatingMode is set to true (i.e. `setAnimatingMode(true)`), and there is a need to update steps, we generate the proper steps and elements based on their generator functions, initialized in AnimationContext as `animationStepGeneratorRef` and `animationElementGeneratorRef`, respectively.
+   * We need to define these generator functions prior to toggling isAnimatingMode. Where they are defined depends on the scenario. 
+      * In the case of tree traversal, we need to update such functions every time the user changes traversal such that, when animating mode is turned on, we have the most updated generator functions.
+      * In the case of binary search tree, we need to update such functions whenever we click on any of the buttons (i.e. Insert Node, Delete Node, etc.) b/c each of these perform different tasks and thus require different steps and elements.
+   * There's one other variable from the AnimationContext called `updateStepsRef`, and we also have to mutate this whenever we know we need to update steps, b/c AnimationManager will only run the generators if this is set to true.
+### Concrete Steps for Animation
+1. Attach `setAnimatingMode(true)` wherever we want to toggle animation from (in the case of binary search tree, it would probably be on every button click)
+2. Update `stepGeneratorRef` / `algorithmStepsRef`, `animationStepGeneratorRef`, and `animationElementGeneratorRef` where necessary (i.e. in the case of binary search tree, it would probably be in every handle function in the Actions component, b/c every handle function results in different outcomes)
 ## Creating a new DSA page
 1. Add the page component to /pages directory (look to [/pages](#pages) section above)
 2. Within page component, render only the DSAPageLayout component, where you can pass in the Actions and Visualization sections. This will generate the appropriate UI for the page.
