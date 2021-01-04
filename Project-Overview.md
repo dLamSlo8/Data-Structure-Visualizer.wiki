@@ -84,8 +84,8 @@ The **steps** is an array with each element representing a snapshot of the anima
        config: {
           <config-property>: <config-value for the current step>
        },
-       log: <string representation of the current step to be added to the animation log>
-    }
+    }, ...,
+    log: <string representation of the current step to be added to the animation log>
 }, ...]
 ```
 The **state** object will directly correspond to props passed to the component when the animation is running. For example, with the traversal ring element for tree traversal, the state is in the form of:
