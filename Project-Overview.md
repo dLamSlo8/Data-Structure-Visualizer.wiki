@@ -118,6 +118,7 @@ For more information on the types of configuration, refer to this [react-spring 
 ### Concrete Steps for Animation
 1. Attach `setAnimatingMode(true)` wherever we want to toggle animation from (in the case of binary search tree, it would probably be on every button click)
 2. Update `stepGeneratorRef` / `algorithmStepsRef`, `animationStepGeneratorRef`, and `animationElementGeneratorRef` where necessary (i.e. in the case of binary search tree, it would probably be in every handle function in the Actions component, b/c every handle function results in different outcomes)
+3. Toggle `updatedStepsRef` to true wherever you find you need to update steps.
 ## Creating a new DSA page
 1. Add the page component to /pages directory (look to [/pages](#pages) section above)
 2. Within page component, render only the DSAPageLayout component, where you can pass in the Actions and Visualization sections. This will generate the appropriate UI for the page.
