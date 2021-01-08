@@ -2,8 +2,11 @@ These are our MVP data structures and algorithms.
 
 # Data Structures
 - **Binary Search Tree**
+   - Add tree history
 - Ternary Search Tree (Trie)
 - **Heap**
+   - Add array representation
+
 
 # Algorithms
 - **Tree Traversals (preorder, inorder, postorder) (Binary Tree**
