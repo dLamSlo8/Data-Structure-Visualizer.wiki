@@ -3,6 +3,7 @@ These are our MVP data structures and algorithms.
 # Data Structures
 - **Binary Search Tree**
    - Add tree history
+   - Add reset tree
 - Ternary Search Tree (Trie)
 - **Heap**
    - Add array representation
