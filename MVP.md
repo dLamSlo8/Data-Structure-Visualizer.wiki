@@ -16,4 +16,8 @@ These are our MVP data structures and algorithms.
 - Binary Search
 - Hashing Collision
 
+# Testing
+- Set up github actions
+- Use react testing library for frontend testing (and maybe cypress for e2e?)
+
 Note: Bolded items are for initial iteration.
